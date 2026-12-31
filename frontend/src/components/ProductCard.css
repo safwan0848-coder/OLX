@@ -1,0 +1,150 @@
+.product-card {
+    border: 1px solid #e1e1e1;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Image */
+
+.product-image {
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.no-image {
+    width: 100%;
+    height: 200px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f1f1f1;
+    color: #888;
+
+    font-size: 14px;
+}
+
+/* Content */
+
+.product-content {
+    padding: 15px;
+}
+
+.product-title {
+    margin: 0 0 8px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    color: #222;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.product-price {
+    margin: 0 0 10px;
+
+    font-size: 20px;
+
+    color: #007bff;
+}
+
+.product-description {
+    margin: 0 0 10px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+
+    overflow: hidden;
+}
+
+.product-category {
+    margin: 0 0 15px;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+/* Buttons */
+
+.product-actions {
+    display: flex;
+    gap: 8px;
+
+    align-items: center;
+}
+
+.add-cart-button {
+    flex: 1;
+
+    border: none;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    background: #007bff;
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.add-cart-button:hover {
+    background: #0069d9;
+}
+
+.view-details {
+    flex: 1;
+
+    padding: 9px;
+
+    border: 1px solid #007bff;
+    border-radius: 6px;
+
+    color: #007bff;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.view-details:hover {
+    background: #007bff;
+    color: white;
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+    .product-actions {
+        flex-direction: column;
+    }
+
+    .add-cart-button,
+    .view-details {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

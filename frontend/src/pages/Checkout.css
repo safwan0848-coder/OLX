@@ -1,0 +1,314 @@
+.checkout-page {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    padding: 35px 20px;
+}
+
+.checkout-header {
+    margin-bottom: 25px;
+}
+
+.checkout-header h2 {
+    margin: 0 0 8px;
+
+    font-size: 30px;
+}
+
+.checkout-header p {
+    margin: 0;
+
+    color: #666;
+}
+
+/* Layout */
+
+.checkout-layout {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 25px;
+
+    align-items: start;
+}
+
+/* Items */
+
+.checkout-items {
+    background: #ffffff;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 10px;
+
+    padding: 20px;
+}
+
+.checkout-items h3,
+.checkout-summary h3 {
+    margin: 0 0 20px;
+
+    font-size: 20px;
+}
+
+.checkout-item {
+    display: grid;
+
+    grid-template-columns: 90px 1fr auto;
+
+    gap: 15px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #eee;
+}
+
+.checkout-item:last-child {
+    border-bottom: none;
+}
+
+.checkout-item-image {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f1f1f1;
+
+    border-radius: 7px;
+
+    overflow: hidden;
+}
+
+.checkout-item-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.checkout-item-image span {
+    color: #888;
+
+    font-size: 12px;
+}
+
+.checkout-item-info h4 {
+    margin: 0 0 8px;
+
+    font-size: 16px;
+}
+
+.checkout-item-info p {
+    margin: 4px 0;
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+.checkout-item-total {
+    font-weight: 700;
+
+    font-size: 16px;
+}
+
+/* Summary */
+
+.checkout-summary {
+    padding: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 10px;
+
+    position: sticky;
+
+    top: 90px;
+}
+
+.summary-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 12px;
+
+    color: #666;
+}
+
+.checkout-summary hr {
+    border: none;
+
+    border-top: 1px solid #e5e5e5;
+
+    margin: 18px 0;
+}
+
+.summary-total {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+
+    font-size: 19px;
+
+    font-weight: 700;
+}
+
+/* Error */
+
+.checkout-error {
+    padding: 11px;
+
+    margin-bottom: 15px;
+
+    border-radius: 6px;
+
+    background: #ffe5e5;
+
+    color: #dc3545;
+
+    font-size: 14px;
+}
+
+/* Buttons */
+
+.place-order-button {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #007bff;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.place-order-button:hover {
+    background: #0069d9;
+}
+
+.place-order-button:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+.back-to-cart-button {
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 7px;
+
+    background: white;
+
+    color: #444;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.back-to-cart-button:hover {
+    background: #f1f1f1;
+}
+
+/* Empty */
+
+.checkout-empty {
+    max-width: 500px;
+
+    margin: 100px auto;
+
+    padding: 40px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 10px;
+}
+
+.checkout-empty p {
+    color: #666;
+
+    margin-bottom: 25px;
+}
+
+.back-products-button {
+    display: inline-block;
+
+    padding: 11px 18px;
+
+    background: #007bff;
+
+    color: white;
+
+    border-radius: 7px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+/* Tablet */
+
+@media (max-width: 800px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-summary {
+        position: static;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+    .checkout-page {
+        padding: 20px 15px;
+    }
+
+    .checkout-item {
+        grid-template-columns: 70px 1fr;
+
+        gap: 12px;
+    }
+
+    .checkout-item-image {
+        width: 70px;
+        height: 70px;
+    }
+
+    .checkout-item-total {
+        grid-column: 2;
+    }
+
+    .checkout-header h2 {
+        font-size: 25px;
+    }
+}

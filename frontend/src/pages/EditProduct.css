@@ -1,0 +1,163 @@
+.edit-product-page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.edit-product-card {
+    background: #ffffff;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+
+    padding: 30px;
+}
+
+.edit-product-card h2 {
+    margin: 0;
+
+    font-size: 28px;
+    color: #222;
+}
+
+.edit-product-subtitle {
+    margin: 8px 0 25px;
+
+    color: #777;
+}
+
+/* Error */
+
+.edit-product-error {
+    margin-bottom: 20px;
+
+    padding: 12px;
+
+    border-radius: 6px;
+
+    background: #ffe5e5;
+    color: #dc3545;
+
+    font-size: 14px;
+}
+
+/* Form */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 11px 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #007bff;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Buttons */
+
+.edit-product-actions {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 25px;
+}
+
+.update-button,
+.cancel-button {
+    flex: 1;
+
+    padding: 12px;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.update-button {
+    border: none;
+
+    background: #007bff;
+    color: white;
+}
+
+.update-button:hover {
+    background: #0069d9;
+}
+
+.update-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.cancel-button {
+    border: 1px solid #ccc;
+
+    background: #ffffff;
+    color: #444;
+}
+
+.cancel-button:hover {
+    background: #f1f1f1;
+}
+
+/* Loading */
+
+.edit-product-status {
+    text-align: center;
+
+    padding: 80px 20px;
+
+    color: #666;
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+    .edit-product-page {
+        padding: 20px 15px;
+    }
+
+    .edit-product-card {
+        padding: 20px;
+    }
+
+    .edit-product-actions {
+        flex-direction: column;
+    }
+}
